@@ -23,7 +23,7 @@ import lombok.AllArgsConstructor;
 
 @RestController
 @AllArgsConstructor
-public class BikeController {
+public class BikeRestController {
 
     private final BikeService bikeService;
 

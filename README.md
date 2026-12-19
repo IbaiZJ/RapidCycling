@@ -18,7 +18,7 @@ Copy `.env.example` to `.env` and fill in the values
 docker compose up -d
 ```
 
-This starts MySQL (port `3307`) and Redis (port `6379`).
+This starts MySQL (port `3307`).
 
 ### 3. Install dependencies and compile the CSS
 
